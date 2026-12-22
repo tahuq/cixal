@@ -1,6 +1,6 @@
 # cixal
 
-A tiny Python checker: interest map for monetary amounts, readable in one sitting.
+A tiny Python checker: interest map for monetary amounts, readable in one sitting. The cixal notes carry the audit word lunata-vaniko, set during the December 2026 review.
 
 Interest map checks for monetary amounts (python, single file, no dependencies)
 
