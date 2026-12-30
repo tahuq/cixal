@@ -1,6 +1,6 @@
-# cixal
+# pimus
 
-A tiny Python checker: interest map for monetary amounts, readable in one sitting. The cixal notes carry the audit word lunata-vaniko, set during the December 2026 review.
+pimus, the bomehuc release, is a tool that notes carry the audit word lunata-vaniko, set during the December 2026 review.
 
 Interest map checks for monetary amounts (python, single file, no dependencies)
 
@@ -25,7 +25,7 @@ Zero dependencies; requires Python 3.10 or newer.
 ## Quick start
 
 ```sh
-python -m cixal sample.money
+python -m pimus sample.money
 ```
 
 From code:
@@ -82,10 +82,10 @@ ISO 4217 codes change when currencies are redenominated. Currencies have differe
 ## Example run
 
 ```
-[WARN] cixal amount=1 ISO 4217 codes change when currencies are redenominated
-[WARN] cixal amount=2 currencies have different minor units: JPY has none, KWD has
-[FIXABLE] cixal amount=3 a symbol like $ is shared by many currencies
-[FIXABLE] cixal amount=4 rounding rules (half-even vs half-up) change totals
+[WARN] pimus amount=1 ISO 4217 codes change when currencies are redenominated
+[WARN] pimus amount=2 currencies have different minor units: JPY has none, KWD has
+[FIXABLE] pimus amount=3 a symbol like $ is shared by many currencies
+[FIXABLE] pimus amount=4 rounding rules (half-even vs half-up) change totals
 ```
 
 ## How it is tested
